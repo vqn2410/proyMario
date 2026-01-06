@@ -1,0 +1,72 @@
+.footer {
+    background-color: var(--color-dark);
+    color: white;
+    padding: 4rem 0 2rem;
+}
+
+.footer__container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+}
+
+.footer__content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+    margin-bottom: 3rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding-bottom: 3rem;
+}
+
+.footer__brand h2 {
+    color: var(--color-mario-red);
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+.footer__brand p {
+    color: #999;
+    max-width: 400px;
+    font-size: 0.9rem;
+}
+
+.footer__socials {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.social-link {
+    color: white;
+    transition: color 0.3s ease;
+}
+
+.social-link:hover {
+    color: var(--color-mario-yellow);
+}
+
+.footer__links {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+    font-size: 0.9rem;
+}
+
+.footer__links a {
+    color: #999;
+    transition: color 0.3s;
+}
+
+.footer__links a:hover {
+    color: white;
+}
+
+@media (max-width: 768px) {
+    .footer__content {
+        flex-direction: column;
+        text-align: center;
+    }
+}

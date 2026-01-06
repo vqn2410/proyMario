@@ -1,0 +1,169 @@
+.hero {
+    position: relative;
+    height: 100vh;
+    width: 100%;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+.hero__background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+}
+
+.hero__background img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hero__overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom,
+            rgba(0, 0, 0, 0.3) 0%,
+            rgba(0, 0, 0, 0.1) 50%,
+            rgba(0, 0, 0, 0.4) 100%);
+}
+
+.hero__container {
+    max-width: 1200px;
+    width: 100%;
+    padding: 0 1.5rem;
+    position: relative;
+    z-index: 10;
+}
+
+.hero__content {
+    max-width: 700px;
+    text-align: left;
+}
+
+.hero__badge {
+    display: inline-block;
+    background-color: var(--color-mario-red);
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 50px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    font-size: 0.8rem;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 4px 10px rgba(229, 37, 33, 0.4);
+}
+
+.hero__title {
+    font-size: 4rem;
+    line-height: 1;
+    margin-bottom: 1.5rem;
+    text-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.text-highlight {
+    color: var(--color-mario-red);
+    -webkit-text-stroke: 2px white;
+    /* Optional: adds a white outline for better contrast heavily stylized */
+    text-shadow: 3px 3px 0px var(--color-dark);
+}
+
+.hero__description {
+    font-size: 1.25rem;
+    margin-bottom: 2.5rem;
+    opacity: 0.9;
+    max-width: 500px;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.hero__actions {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.8rem 2rem;
+    border-radius: 50px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
+    transition: all 0.3s ease;
+}
+
+.btn--primary {
+    background-color: var(--color-mario-red);
+    color: white;
+    box-shadow: 0 8px 25px rgba(229, 37, 33, 0.5);
+}
+
+.btn--primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 30px rgba(229, 37, 33, 0.6);
+    background-color: #ff3333;
+}
+
+.btn--secondary {
+    background-color: white;
+    color: var(--color-dark);
+}
+
+.btn--secondary:hover {
+    transform: translateY(-3px);
+    background-color: var(--color-gray);
+}
+
+.hero__scroll-indicator {
+    position: absolute;
+    bottom: 2rem;
+    left: 50%;
+    transform: translateX(-50%);
+    opacity: 0.7;
+}
+
+.mouse {
+    width: 26px;
+    height: 40px;
+    border: 2px solid white;
+    border-radius: 20px;
+    position: relative;
+}
+
+.mouse::after {
+    content: '';
+    position: absolute;
+    top: 6px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 4px;
+    height: 6px;
+    background-color: white;
+    border-radius: 2px;
+}
+
+@media (max-width: 768px) {
+    .hero__title {
+        font-size: 2.5rem;
+    }
+
+    .hero__content {
+        text-align: center;
+        margin: 0 auto;
+    }
+
+    .hero__actions {
+        justify-content: center;
+    }
+}

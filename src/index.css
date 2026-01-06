@@ -1,0 +1,109 @@
+/* =========================================
+   Importación de Fuentes
+   ========================================= */
+/* Importamos la fuente 'Outfit' desde Google Fonts para un estilo moderno */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap');
+
+/* =========================================
+   Variables Globales (Custom Properties)
+   ========================================= */
+:root {
+  /* Paleta de colores inspirada en Mario Bros */
+  --color-mario-red: #E52521;
+  /* Rojo característico de Mario */
+  --color-mario-blue: #009DDC;
+  /* Azul del overol */
+  --color-mario-yellow: #FBD000;
+  /* Amarillo de las monedas/estrellas */
+  --color-mario-green: #43B047;
+  /* Verde de Luigi/Tuberías */
+
+  /* Colores neutros para la interfaz */
+  --color-dark: #1a1a1a;
+  --color-light: #ffffff;
+  --color-gray: #f4f4f4;
+
+  /* Tipografía principal */
+  --font-main: 'Outfit', sans-serif;
+}
+
+/* =========================================
+   Reset CSS Básico
+   ========================================= */
+* {
+  box-sizing: border-box;
+  /* El padding y border no aumentan el tamaño total */
+  margin: 0;
+  padding: 0;
+}
+
+/* =========================================
+   Estilos Base del Cuerpo
+   ========================================= */
+body {
+  font-family: var(--font-main);
+  background-color: var(--color-light);
+  color: var(--color-dark);
+  line-height: 1.6;
+  /* Mejor legibilidad */
+  overflow-x: hidden;
+  /* Evita scroll horizontal accidental */
+}
+
+/* =========================================
+   Tipografía
+   ========================================= */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: 800;
+  line-height: 1.1;
+  text-transform: uppercase;
+  letter-spacing: -0.02em;
+  /* Kerning ajustado para títulos impactantes */
+}
+
+/* =========================================
+   Elementos Generales
+   ========================================= */
+img {
+  max-width: 100%;
+  /* Imágenes responsivas */
+  display: block;
+  /* Evita espacios extra debajo */
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  outline: none;
+  font-family: inherit;
+}
+
+/* =========================================
+   Personalización del Scrollbar
+   ========================================= */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-gray);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-mario-red);
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #c41e1a;
+}
